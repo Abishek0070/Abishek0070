@@ -20,28 +20,9 @@
 
 ---
 
-```python
-class Abishek:
-
-    role = "AI/ML Engineer"
-
-    focus = [
-        "LLM Systems",
-        "Agentic AI",
-        "Machine Learning",
-        "AI Infrastructure"
-    ]
-
-    philosophy = "Build → Ship → Break → Harden → Repeat"
-```
-
 ## About
 
 I'm an AI/ML engineer interested in building **practical AI systems**, particularly around LLMs, retrieval, agents and machine learning.
-
-I enjoy working beyond the model itself — designing retrieval pipelines, building APIs, integrating models, deploying systems and figuring out what breaks when real users start using them.
-
-I've worked on systems ranging from **production RAG applications** to **LLM fine-tuning and agentic workflows**.
 
 ---
 
@@ -61,7 +42,7 @@ Research           ML Optimization · Quantum × ML
 
 ### Production RAG
 
-Built and deployed a RAG system used by **500+ students**.
+Built and deployed a RAG system used by **real users**.
 
 
 ### LLM Fine-tuning
@@ -94,7 +75,7 @@ Goal → Reason → Tool → Execute → Observe → Repeat
 
 ### Languages
 
-`Python` · `Golang` 
+`Python` · `Golang` . `Java`
 
 ### AI / ML
 
@@ -117,18 +98,6 @@ The goal:
 
 **"It works on my machine." → "It works when someone else uses it."**
 
-
-## Connect
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/abishek-b-56808533b/">LinkedIn</a>
-  ·   <a href="abishekkk.netlify.app">Portfolio</a>
-  ·   <a href="https://medium.com/@Abishek0070">Medium</a>
-  ·   <a href="https://huggingface.co/Abishek0070">Hugging Face</a>
-  ·   <a href="https://stackoverflow.com/users/31203028">Stack Overflow</a>
-
-<br/><br/>
 
 <sub>Build things. Ship them. Learn from what breaks.</sub>
 
