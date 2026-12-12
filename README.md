@@ -48,11 +48,5 @@ Research           ML Optimization · Quantum × ML
 * Local / open-source models
 * Machine learning tooling
 
-
-The goal:
-
-**"It works on my machine." → "It works when someone else uses it."**
-
-
 </div>
-```
+
