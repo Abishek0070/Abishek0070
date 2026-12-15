@@ -40,7 +40,7 @@ Research           ML Optimization · Quantum × ML
 
 ## Open Source
 
-**Open-source contributor** focused on AI and ML tooling.
+**Open-source contributor** focused on AI and ML tooling and Typescript projects.
 
 * LLM infrastructure
 * AI developer tools
